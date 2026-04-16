@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arjun Rajan — Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: #f9f9f7;
+      color: #1a1a18;
+      min-height: 100vh;
+      padding: 2rem 1rem;
+    }
+
+    .page {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    /* Navigation */
+    nav {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      border-bottom: 0.5px solid #ddd;
+      padding-bottom: 0.75rem;
+    }
+    nav a {
+      font-size: 14px;
+      color: #888;
+      text-decoration: none;
+      padding: 4px 0;
+    }
+    nav a.active {
+      color: #1a1a18;
+      font-weight: 500;
+      border-bottom: 2px solid #534AB7;
+      padding-bottom: 2px;
+    }
+    nav a:hover { color: #1a1a18; }
+
+    /* Hero Card */
+    .hero {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      padding: 1.5rem;
+      background: #f1efe8;
+      border-radius: 12px;
+      border: 0.5px solid #ddd;
+      margin-bottom: 1.5rem;
+    }
+    .avatar {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background: #CECBF6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      font-weight: 500;
+      color: #3C3489;
+      flex-shrink: 0;
+    }
+    .hero-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 24px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .hero-role {
+      font-size: 14px;
+      color: #666;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      padding: 3px 10px;
+      border-radius: 8px;
+      background: #EEEDFE;
+      color: #3C3489;
+      margin-top: 8px;
+    }
+
+    /* Stat Cards */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 1.5rem;
+    }
+    .stat-card {
+      background: #f1efe8;
+      border-radius: 8px;
+      padding: 1rem;
+    }
+    .stat-label {
+      font-size: 12px;
+      color: #888;
+      margin-bottom: 4px;
+    }
+    .stat-value {
+      font-size: 24px;
+      font-weight: 500;
+    }
+
+    /* Section Title */
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 18px;
+      font-weight: 400;
+      margin-bottom: 1rem;
+    }
+
+    /* Project Cards */
+    .project-card {
+      background: #fff;
+      border: 0.5px solid #ddd;
+      border-radius: 12px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 0.75rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .project-name {
+      font-size: 15px;
+      font-weight: 500;
+      margin-bottom: 4px;
+    }
+    .project-desc {
+      font-size: 13px;
+      color: #888;
+    }
+    .tag {
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: #f1efe8;
+      color: #666;
+      border: 0.5px solid #ddd;
+      white-space: nowrap;
+    }
+
+    /* Buttons */
+    .btn {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 14px;
+      padding: 8px 18px;
+      border-radius: 8px;
+      border: 0.5px solid #ccc;
+      background: transparent;
+      color: #1a1a18;
+      cursor: pointer;
+    }
+    .btn:hover { background: #f1efe8; }
+
+    .actions {
+      margin-top: 1.5rem;
+      display: flex;
+      gap: 10px;
+    }
+
+    /* Footer */
+    footer {
+      font-size: 13px;
+      color: #888;
+      border-top: 0.5px solid #ddd;
+      padding-top: 1rem;
+      margin-top: 1rem;
+      display: flex;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+
+    <nav>
+      <a href="#" class="active">Profile</a>
+      <a href="#">Projects</a>
+      <a href="#">Blog</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <div class="hero">
+      <div class="avatar">AR</div>
+      <div>
+        <p class="hero-name">Arjun Rajan</p>
+        <p class="hero-role">Frontend Developer · Chennai, India</p>
+        <span class="badge">Open to work</span>
+      </div>
+    </div>
+
+    <div class="card-grid">
+      <div class="stat-card">
+        <p class="stat-label">Projects</p>
+        <p class="stat-value">24</p>
+      </div>
+      <div class="stat-card">
+        <p class="stat-label">Commits</p>
+        <p class="stat-value">1,482</p>
+      </div>
+      <div class="stat-card">
+        <p class="stat-label">Stars</p>
+        <p class="stat-value">310</p>
+      </div>
+    </div>
+
+    <h3 class="section-title">Recent projects</h3>
+
+    <div class="project-card">
+      <div>
+        <p class="project-name">Weather Dashboard</p>
+        <p class="project-desc">Real-time weather with charts & forecasts</p>
+      </div>
+      <span class="tag">React</span>
+    </div>
+
+    <div class="project-card">
+      <div>
+        <p class="project-name">Task Manager</p>
+        <p class="project-desc">Drag-and-drop Kanban board</p>
+      </div>
+      <span class="tag">HTML/CSS/JS</span>
+    </div>
+
+    <div class="project-card">
+      <div>
+        <p class="project-name">Portfolio Site</p>
+        <p class="project-desc">Personal website with dark mode</p>
+      </div>
+      <span class="tag">Vue</span>
+    </div>
+
+    <div class="actions">
+      <button class="btn">Copy HTML</button>
+      <button class="btn">View source</button>
+    </div>
+
+    <footer>
+      <span>© 2026 Arjun Rajan</span>
+      <span>Built with HTML & CSS</span>
+    </footer>
+
+  </div>
+</body>
+</html>
